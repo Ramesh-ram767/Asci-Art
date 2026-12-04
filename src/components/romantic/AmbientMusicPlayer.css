@@ -1,0 +1,97 @@
+.ambient-music {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.ambient-music__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  height: 32px;
+  padding: 0 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(17, 17, 30, 0.72);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-smooth),
+    color var(--duration-fast) var(--ease-smooth),
+    background-color var(--duration-fast) var(--ease-smooth),
+    box-shadow var(--duration-fast) var(--ease-smooth);
+}
+
+.ambient-music__toggle:hover {
+  color: var(--text-primary);
+  border-color: var(--border-accent);
+}
+
+.ambient-music__toggle.is-playing {
+  border-color: rgba(255, 79, 216, 0.45);
+  background: rgba(168, 85, 247, 0.14);
+  color: var(--text-primary);
+  box-shadow: 0 0 18px rgba(255, 79, 216, 0.14);
+}
+
+.ambient-music__note {
+  color: var(--accent-pink);
+}
+
+.ambient-music__vol {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.55rem;
+  height: 32px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(17, 17, 30, 0.72);
+}
+
+.ambient-music__mute {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  padding: 0;
+  cursor: pointer;
+}
+
+.ambient-music__mute:hover {
+  color: var(--text-primary);
+}
+
+.ambient-music__slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 54px;
+  height: 3px;
+  border-radius: var(--radius-pill);
+  background: rgba(244, 242, 255, 0.18);
+  cursor: pointer;
+}
+
+.ambient-music__slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-pink);
+}
+
+.ambient-music__slider::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--accent-pink);
+}
+
+@media (max-width: 520px) {
+  .ambient-music__label {
+    display: none;
+  }
+}

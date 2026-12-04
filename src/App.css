@@ -1,0 +1,57 @@
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+}
+
+.app-shell main {
+  flex: 1;
+}
+
+.main-atelier {
+  padding-top: 76px;
+  min-height: calc(100vh - 110px);
+}
+
+.atelier-view-transition {
+  animation: atelierVeilEnter 320ms var(--ease-cinematic);
+}
+
+@keyframes atelierVeilEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.app-toast {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: var(--z-toast);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: calc(100vw - 2.5rem);
+  padding: 0.78rem 1.2rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), var(--glow-purple);
+  animation: modalEnter var(--duration-base) var(--ease-cinematic);
+}
+
+.app-toast__dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan);
+}

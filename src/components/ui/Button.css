@@ -1,0 +1,103 @@
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-smooth),
+    border-color var(--duration-fast) var(--ease-smooth),
+    color var(--duration-fast) var(--ease-smooth),
+    box-shadow var(--duration-base) var(--ease-cinematic),
+    transform var(--duration-fast) var(--ease-cinematic);
+}
+
+.ui-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.ui-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ui-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sizes */
+.ui-btn--sm {
+  padding: 0.48rem 0.95rem;
+  font-size: 0.8125rem;
+}
+
+.ui-btn--md {
+  padding: 0.7rem 1.35rem;
+  font-size: 0.875rem;
+}
+
+.ui-btn--lg {
+  padding: 0.9rem 1.8rem;
+  font-size: 0.9375rem;
+}
+
+.ui-btn--full {
+  width: 100%;
+}
+
+/* Variants */
+.ui-btn--primary {
+  background: linear-gradient(135deg, rgba(109, 40, 217, 0.92), rgba(168, 85, 247, 0.88));
+  border-color: rgba(168, 85, 247, 0.55);
+  color: var(--text-primary);
+  box-shadow: var(--glow-purple);
+}
+
+.ui-btn--primary:hover:not(:disabled) {
+  border-color: rgba(255, 79, 216, 0.72);
+  box-shadow: 0 0 28px rgba(168, 85, 247, 0.28), 0 0 18px rgba(255, 79, 216, 0.14);
+  transform: translateY(-1px);
+}
+
+.ui-btn--secondary {
+  background: var(--bg-secondary);
+  border-color: var(--border-default);
+  color: var(--text-primary);
+}
+
+.ui-btn--secondary:hover:not(:disabled) {
+  background: var(--bg-elevated);
+  border-color: var(--border-accent);
+  box-shadow: var(--glow-purple);
+}
+
+.ui-btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-secondary);
+}
+
+.ui-btn--ghost:hover:not(:disabled) {
+  color: var(--text-primary);
+  background: rgba(244, 242, 255, 0.05);
+}
+
+.ui-btn--danger {
+  background: rgba(255, 79, 216, 0.08);
+  border-color: rgba(255, 79, 216, 0.32);
+  color: #ff9ae8;
+}
+
+.ui-btn--danger:hover:not(:disabled) {
+  background: rgba(255, 79, 216, 0.16);
+  border-color: rgba(255, 79, 216, 0.65);
+}

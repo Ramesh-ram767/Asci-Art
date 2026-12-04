@@ -1,0 +1,134 @@
+.landing-overview__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+@media (min-width: 860px) {
+  .landing-overview__header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.landing-overview__title {
+  margin: 0.45rem 0 0;
+}
+
+.landing-overview__lead {
+  margin: 0;
+  max-width: 46ch;
+}
+
+.landing-overview__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 980px) {
+  .landing-overview__grid {
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+}
+
+.landing-overview__chapters {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.landing-chapter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.landing-chapter__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.landing-chapter__num {
+  color: var(--accent-cyan);
+  font-size: 0.72rem;
+}
+
+.landing-chapter__icon {
+  color: var(--accent-purple);
+}
+
+.landing-chapter__title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.landing-chapter__copy {
+  margin: 0;
+}
+
+.landing-demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.landing-demo-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.landing-demo-card__title {
+  margin: 0.25rem 0 0;
+}
+
+.landing-demo-card__badge {
+  font-size: 0.66rem;
+  color: var(--accent-cyan);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-cyan);
+  background: rgba(66, 232, 255, 0.06);
+}
+
+.landing-demo-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding-top: 0.35rem;
+}
+
+.landing-demo-card__footer p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.landing-ascii-banner {
+  margin-top: 2rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.landing-ascii-banner__art {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: clamp(0.62rem, 1.15vw, 0.78rem);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  overflow-x: auto;
+}

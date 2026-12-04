@@ -1,0 +1,63 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.25rem, 5vw, 4rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .about-layout {
+    grid-template-columns: 0.92fr 1.08fr;
+  }
+}
+
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.about-heading {
+  margin: 0;
+}
+
+.about-lead {
+  margin: 0;
+  max-width: 46ch;
+}
+
+.about-emblem {
+  margin-top: 0.75rem;
+  max-width: 300px;
+}
+
+.about-emblem__svg {
+  width: 100%;
+  height: auto;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.about-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.about-pillar__num {
+  color: var(--accent-cyan);
+  font-size: 0.72rem;
+}
+
+.about-pillar__title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.about-pillar__copy {
+  margin: 0;
+}

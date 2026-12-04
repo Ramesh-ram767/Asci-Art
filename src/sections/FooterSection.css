@@ -1,0 +1,57 @@
+.site-footer {
+  position: relative;
+  z-index: var(--z-content);
+  padding-block: 2.75rem;
+  background: var(--bg-primary);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.site-footer__wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.14em;
+  color: var(--text-primary);
+}
+
+.site-footer__tagline {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.35rem;
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.site-footer__link {
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-smooth);
+}
+
+.site-footer__link:hover {
+  color: var(--accent-pink);
+}
+
+.site-footer__colophon {
+  color: var(--text-subtle);
+}

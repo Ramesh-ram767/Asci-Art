@@ -1,0 +1,61 @@
+:root {
+  /* Core Surfaces */
+  --bg-primary: #050508;
+  --bg-secondary: #0b0b14;
+  --bg-elevated: #11111e;
+  --bg-surface-subtle: rgba(17, 17, 30, 0.72);
+
+  /* Accent & Romantic Neon Spectrum */
+  --accent-violet: #6d28d9;
+  --accent-purple: #a855f7;
+  --accent-pink: #ff4fd8;
+  --accent-cyan: #42e8ff;
+
+  /* Text Hierarchy */
+  --text-primary: #f4f2ff;
+  --text-secondary: rgba(244, 242, 255, 0.72);
+  --text-muted: rgba(244, 242, 255, 0.48);
+  --text-subtle: rgba(244, 242, 255, 0.28);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(244, 242, 255, 0.08);
+  --border-default: rgba(244, 242, 255, 0.14);
+  --border-accent: rgba(168, 85, 247, 0.42);
+  --border-pink: rgba(255, 79, 216, 0.38);
+  --border-cyan: rgba(66, 232, 255, 0.34);
+
+  /* Subtle Neon Glows (restraint first) */
+  --glow-purple: 0 0 28px rgba(168, 85, 247, 0.16);
+  --glow-pink: 0 0 24px rgba(255, 79, 216, 0.14);
+  --glow-cyan: 0 0 24px rgba(66, 232, 255, 0.12);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --section-gap: clamp(4.5rem, 8vw, 7.5rem);
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Motion Curves & Durations */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 680ms;
+
+  /* Z-index layers */
+  --z-ambient: 0;
+  --z-content: 10;
+  --z-nav: 40;
+  --z-modal: 80;
+  --z-toast: 100;
+}
