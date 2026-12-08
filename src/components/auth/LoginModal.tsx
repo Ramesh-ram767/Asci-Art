@@ -364,7 +364,7 @@ export function LoginModal({
                     maxLength={48}
                     value={coupleName}
                     onChange={(e) => setCoupleName(e.target.value)}
-                    placeholder="e.g., Yamuna & Ramesh"
+                    placeholder="e.g., Radha Krishhna"
                   />
                 </div>
 
